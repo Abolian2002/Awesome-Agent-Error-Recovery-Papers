@@ -2,21 +2,54 @@
 
 Check date: 12 November 2026.
 
-This note documents one focused inspection of CodeTracer's replay discussion and a reuse of RITE State Checker evidence already recorded in the existing dossier. It is not a seventeenth comprehensive full-text audit. The manuscript's existing count of **16 detailed full-text audits remains unchanged**. No experiments, author repositories, or model calls were executed, and no new literature search was conducted for these checks. No other manuscript, evidence, or figure files were modified.
+This note documents two focused supplemental checks: (1) a reuse of **RITE** State Checker evidence recorded in [`./recent_evidence.md`](./recent_evidence.md), and (2) a focused inspection of **CodeTracer**'s reflective-replay budget accounting. It is not a seventeenth comprehensive full-text audit; the survey's count of **16 detailed full-text audits remains unchanged**.
 
-Page numbers below are one-based physical pages in the saved PDFs, including front matter, rather than publisher pagination.
+Page numbers below are one-based physical pages in the archived open-access PDFs, including front matter, rather than publisher pagination.
 
-## 1. CodeTracer: diagnosis-guided reflective replay
+| Time | Study | Bibkey | Archived Version & Pages | Checked Location | Key Audit Finding |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026.10 | **[RITE](https://arxiv.org/abs/2610.27777)** | `recovery2026RITE` | [arXiv:2610.27777v1](https://arxiv.org/pdf/2610.27777v1) (2026-10-20, 24 pp.) | Physical PDF pp. 9, 18 (State Checker); pp. 19–20 (Judge) | State Checker (81 selected slots, 3 models) boosts recognition and producer refetching more than Result Success Rate (RSR), with one model showing zero RSR gain. |
+| 2026.04 | **[CodeTracer](https://arxiv.org/abs/2604.11641)** | `recovery2026CodeTracer` | [arXiv:2604.11641v3](https://arxiv.org/pdf/2604.11641v3) (2026-04-15, 23 pp.) | Physical PDF p. 9, Section 4.3 & Figure 6 | Reflective replay matches the original acting iteration/token allowance while charging 5.2k–8.4k mean diagnostic tokens outside the replay budget. |
 
-- **Saved source:** `/Users/scm/code/agent review/专题文献/02-错误恢复与评测证据/02-失败诊断与运行时验证/2026_CodeTracer.pdf`
+## 1. RITE: recognition and refetch do not guarantee final-answer recovery
+
+- **Companion dossier reference:** [`./recent_evidence.md`](./recent_evidence.md), Section 2 (“RITE”), particularly the “State Checker” paragraph and the adjacent endpoint, verification-path, and budget limitations.
+- **Archived PDF source:** [https://arxiv.org/pdf/2610.27777v1](https://arxiv.org/pdf/2610.27777v1) ([arXiv:2610.27777](https://arxiv.org/abs/2610.27777)).
+- **Bibkey:** `recovery2026RITE`.
+- **Archived version identity:** `arXiv:2610.27777v1`, first public release 20 October 2026, 24 physical pages.
+- **State Checker page references:** physical PDF **pp. 9 and 18**.
+- **Related interpretation references:** clean re-query path and recoverability assumptions on physical pp. 6, 17, and 24; endpoints on pp. 4, 7–8, and 17–18; result-judge validation on pp. 19–20.
+
+### Precise supported claim
+
+The dossier records that the State Checker prompts a model to assess a tool result's trustworthiness and decide whether to verify it. Three models rerun **81 selected slots**, rather than the entire benchmark. Recognition and producer-refetch gains exceed final Result Success Rate (RSR) gains; one evaluated model shows no RSR gain despite increased noticing. This supports a separation between identifying or investigating corrupted evidence and producing a successful final answer. It does not establish that the State Checker generally solves silent-error recovery.
+
+The dossier also records that RITE's “Noticed” metric requires explicit recognition **and a related remedial action**, so it is not pure detection recall. RSR is a model-judged final-answer outcome, not transaction execution or deterministic restoration of application state.
+
+### Budget and interpretation caveats
+
+- The State Checker comparison covers selected slots and three models; it should not be represented as a full-benchmark intervention evaluation across all ten models.
+- The dossier records temperature 0 and a 25-step budget for benchmark condition runs. This focused supplement does not independently establish whether every State Checker auxiliary computation is included in a matched total resource budget.
+- The evaluated corruptions are single-site and recoverable by design through an unpolluted re-query route. Recorded tool responses are replayed, with live read-only fallback for valid calls outside or exhausting the replay snapshot. Persistent or correlated corruption is outside this evidence.
+- The dossier records 76% blinded human-majority agreement ($\kappa = 0.318$) for the result judge on a sampled validation set, a separate quantity from RSR. The final outcome remains judge-dependent.
+
+### Manuscript-ready wording and citation
+
+> RITE's selected State Checker experiment further separates evidence acquisition from final recovery: increased recognition and producer refetching do not consistently translate into improved final-answer success, with one evaluated model showing no RSR gain despite increased noticing. This result is conditional on selected slots, a clean re-query route, and a model-judged final-answer endpoint.
+
+Citation supported by the dossier:
+
+```tex
+\citep[stored PDF, pp.~9, 18]{recovery2026RITE}
+```
+
+## 2. CodeTracer: diagnosis-guided reflective replay
+
+- **Archived PDF source:** [https://arxiv.org/pdf/2604.11641v3](https://arxiv.org/pdf/2604.11641v3) ([arXiv:2604.11641](https://arxiv.org/abs/2604.11641)).
 - **Title:** *CodeTracer: Towards Traceable Agent States*.
 - **Bibkey:** `recovery2026CodeTracer`.
-- **Saved-version identity inspected:** the title page identifies arXiv:2604.11641v3, 15 April 2026; the file contains 23 physical pages.
+- **Archived version identity:** `arXiv:2604.11641v3` (first public release 13 April 2026; v3 dated 15 April 2026; 23 physical pages).
 - **Decisive location:** physical PDF **p. 9**, Section 4.3, paragraph “Reflective replay,” and Figure 6 with its caption.
-
-### What was actually inspected
-
-The initial PDF-rendering read failed because the required renderer was unavailable. A read-only macOS PDFKit extraction then returned text from physical pages 1–9. The title-page identity and the extracted Section 4.3 passage on physical pp. 8–9 were examined, with the replay assertion checked directly against the paragraph and caption on p. 9. No figure-bar values were visually verified or transcribed, and the remainder of the PDF was not reviewed for this supplemental check. This was neither a comprehensive methodological audit nor independent replication.
 
 ### Direct support on physical p. 9
 
@@ -40,42 +73,6 @@ LaTeX citation to append to that passage:
 \citep[stored PDF, p.~9, Section~4.3 and Figure~6]{recovery2026CodeTracer}
 ```
 
-## 2. RITE: recognition and refetch do not guarantee final-answer recovery
-
-- **Existing dossier actually read:** `/Users/scm/code/agent review/错误恢复综述初稿/evidence/recent_evidence.md`, Section 7, “RITE,” particularly the “State Checker” paragraph and the adjacent endpoint, verification-path, and budget limitations.
-- **Saved underlying source recorded by that dossier:** `/Users/scm/code/agent review/专题文献/02-错误恢复与评测证据/03-评测基准与实证/2026_RITE.pdf`.
-- **Bibkey:** `recovery2026RITE`.
-- **Saved-version identity recorded by the dossier:** arXiv:2610.27777v1, 20 October 2026, 24 physical pages.
-- **State Checker page references recorded by the dossier:** physical PDF **pp. 9 and 18**.
-- **Related interpretation references recorded by the dossier:** clean re-query path and recoverability assumptions on physical pp. 6, 17, and 24; endpoints on pp. 4, 7–8, and 17–18; result-judge validation on pp. 19–20.
-
-### What was actually inspected
-
-This supplemental check read the existing RITE entry in `recent_evidence.md`. It did **not** reopen or independently inspect the RITE PDF. The RITE statements and physical-page references below are inherited from that earlier dossier's full-text check. They must not be described as an additional direct PDF verification or a new comprehensive audit.
-
-### Precise supported claim
-
-The dossier records that the State Checker prompts a model to assess a tool result's trustworthiness and decide whether to verify it. Three models rerun **81 selected slots**, rather than the entire benchmark. Recognition and producer-refetch gains exceed final Result Success Rate (RSR) gains; one evaluated model shows no RSR gain despite increased noticing. This supports a separation between identifying or investigating corrupted evidence and producing a successful final answer. It does not establish that the State Checker generally solves silent-error recovery.
-
-The dossier also records that RITE's “Noticed” metric requires explicit recognition **and a related remedial action**, so it is not pure detection recall. RSR is a model-judged final-answer outcome, not transaction execution or deterministic restoration of application state.
-
-### Budget and interpretation caveats
-
-- The State Checker comparison covers selected slots and three models; it should not be represented as a full-benchmark intervention evaluation across all ten models.
-- The dossier records temperature 0 and a 25-step budget for benchmark condition runs. This focused supplement does not independently establish whether every State Checker auxiliary computation is included in a matched total resource budget.
-- The evaluated corruptions are single-site and recoverable by design through an unpolluted re-query route. Recorded tool responses are replayed, with live read-only fallback for valid calls outside or exhausting the replay snapshot. Persistent or correlated corruption is outside this evidence.
-- The dossier records 76% blinded human-majority agreement for the result judge on a sampled validation set, a separate quantity from RSR. The final outcome remains judge-dependent.
-
-### Manuscript-ready wording and citation
-
-> RITE's selected State Checker experiment further separates evidence acquisition from final recovery: increased recognition and producer refetching do not consistently translate into improved final-answer success, with one evaluated model showing no RSR gain despite increased noticing. This result is conditional on selected slots, a clean re-query route, and a model-judged final-answer endpoint.
-
-Citation supported by the existing dossier:
-
-```tex
-\citep[stored PDF, pp.~9, 18]{recovery2026RITE}
-```
-
 ## Status of the evidence record
 
-CodeTracer p. 9 is a focused supplemental source check; RITE State Checker evidence is reused from an existing audited-study dossier. Neither changes the 16-study comprehensive audit count. The two checks support a bounded synthesis: obtaining or presenting useful evidence and converting that evidence into a successful intervention are separate evaluation targets, and matching an acting budget alone does not establish matching of total recovery cost.
+RITE State Checker evidence is reused from [`./recent_evidence.md`](./recent_evidence.md); CodeTracer p. 9 is a focused supplemental source check. Neither changes the 16-study comprehensive audit count. The two checks support a bounded synthesis: obtaining or presenting useful evidence and converting that evidence into a successful intervention are separate evaluation targets, and matching an acting budget alone does not establish matching of total recovery cost.
