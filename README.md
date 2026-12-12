@@ -1,6 +1,6 @@
 # Awesome Agent Error Recovery Papers
 
-This repository collects and organizes research papers, benchmarks, and empirical studies on **Error Recovery in Large Language Model-Based Agents**. As LLM agents move from single-turn text generation into long-horizon, stateful environments (including software repositories, web and desktop graphical interfaces, external tool and API workflows, and multi-agent systems), execution errors can propagate across steps, persist silently, or cause irreversible external side effects.
+This repository collects and organizes research papers, benchmarks, and empirical studies on **Error Recovery in Large Language Model-Based Agents**. As LLM agents move from single-turn text generation into long-horizon, stateful environments (including software repositories, web and desktop graphical interfaces, external tool and API workflows, and embodied environments), execution errors can propagate across steps, persist silently, or cause irreversible external side effects.
 
 This repository accompanies our survey: **A Survey of Error Recovery in Large Language Model-Based Agents**.
 
@@ -49,11 +49,14 @@ We organize the literature across four core areas:
 | 2026.08 | [Real-Time Detection and Repair of LLM Agent Failures](https://arxiv.org/abs/2608.02464) | arXiv |
 | 2026.05 | [Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning](https://openreview.net/forum?id=V0AFOUpwqi) | NeurIPS 2026 |
 | 2026.02 | [Wink: Recovering from Misbehaviors in Coding Agents](https://arxiv.org/abs/2602.17037) | AIware 2026 |
+| 2026 | [RoboFailRing: Retrieval-Augmented and Language Grounding Failure Detection for VLM-enabled Robotic Manipulation](https://aclanthology.org/2026.acl-long.602/) | ACL 2026 |
 | 2025.10 | [Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems](https://arxiv.org/abs/2510.26585) | ICLR 2026 |
 | 2025.09 | [AgentGuard: Runtime Verification of AI Agents](https://arxiv.org/abs/2509.23864) | ICSE 2025 |
 | 2025.08 | [Reliable Weak-to-Strong Monitoring of LLM Agents](https://openreview.net/forum?id=WV7xIboTDK) | ICLR 2026 |
 | 2025.03 | [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://arxiv.org/abs/2503.18666) | ICSE 2026 |
+| 2024.12 | [Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection](https://arxiv.org/abs/2412.04455) | CVPR 2025 |
 | 2024.06 | [GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning](https://arxiv.org/abs/2406.09187) | ICML 2025 |
+| 2023.07 | [DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment](https://arxiv.org/abs/2307.00329) | IROS 2024 |
 
 ### Failure Attribution
 
@@ -80,6 +83,7 @@ We organize the literature across four core areas:
 | 2025.03 | [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) | NeurIPS 2025 |
 | 2025.02 | [Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis](https://arxiv.org/abs/2502.08224) | WWW 2025 |
 | 2023.10 | [RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models](https://arxiv.org/abs/2310.16340) | CIKM 2024 |
+| 2023.06 | [REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction](https://arxiv.org/abs/2306.15724) | CoRL 2023 |
 
 ### Verification and Process Supervision
 
@@ -152,6 +156,7 @@ We organize the literature across four core areas:
 | 2023.05 | [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291) | TMLR 2024 |
 | 2023.03 | [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366) | NeurIPS 2023 |
 | 2022.10 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | ICLR 2023 |
+| 2022.07 | [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608) | CoRL 2022 |
 
 ### State Rollback and Compensation
 
@@ -184,6 +189,9 @@ We organize the literature across four core areas:
 | 2025.04 | [Progent: Securing AI Agents with Privilege Control](https://arxiv.org/abs/2504.11703) | arXiv |
 | 2025.03 | [ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning](https://arxiv.org/abs/2503.22738) | arXiv |
 | 2025.03 | [Defeating Prompt Injections by Design](https://arxiv.org/abs/2503.18813) | arXiv |
+| 2025.03 | [Safety Guardrails for LLM-Enabled Robots](https://arxiv.org/abs/2503.07885) | IEEE RA-L 2026 |
+| 2024.09 | [SELP: Generating Safe and Efficient Task Plans for Robot Agents with Large Language Models](https://arxiv.org/abs/2409.19471) | ICRA 2025 |
+| 2023.07 | [Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners](https://arxiv.org/abs/2307.01928) | CoRL 2023 |
 
 ### Post-Training for Error Recovery
 
@@ -198,7 +206,9 @@ We organize the literature across four core areas:
 | 2025.03 | [SEAlign: Alignment Training for Software Engineering Agent](https://doi.org/10.1145/3744916.3764563) | ICSE 2026 |
 | 2024.12 | [Training Software Engineering Agents and Verifiers with SWE-Gym](https://arxiv.org/abs/2412.21139) | ICML 2025 |
 | 2024.10 | [SuperCorrect: Advancing Small LLM Reasoning with Thought Template Distillation and Self-Correction](https://arxiv.org/abs/2410.09008) | ICLR 2025 |
+| 2024.10 | [AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation](https://arxiv.org/abs/2410.00371) | ICLR 2025 |
 | 2024.09 | [Training Language Models to Self-Correct via Reinforcement Learning](https://arxiv.org/abs/2409.12917) | arXiv |
+| 2024.09 | [RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning](https://arxiv.org/abs/2409.14674) | ICRA 2025 |
 | 2024.07 | [Recursive Introspection: Teaching Language Model Agents How to Self-Improve](https://arxiv.org/abs/2407.18219) | arXiv |
 | 2024.06 | [ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search](https://arxiv.org/abs/2406.03816) | NeurIPS 2024 |
 
@@ -258,6 +268,7 @@ We organize the literature across four core areas:
 | 2026.05 | [AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators](https://openreview.net/forum?id=P9qqypDzuC) | NeurIPS 2026 |
 | 2026.04 | [TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories](https://arxiv.org/abs/2604.07223) | COLM 2026 |
 | 2026.02 | [Towards a Science of AI Agent Reliability](https://proceedings.mlr.press/v306/rabanser26a.html) | ICML 2026 |
+| 2025.06 | [IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks](https://arxiv.org/abs/2506.16402) | AAAI 2026 |
 | 2024.10 | [ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents](https://arxiv.org/abs/2410.06703) | ICLR 2026 |
 | 2024.06 | [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) | arXiv |
 | 2024.01 | [R-Judge: Benchmarking Safety Risk Awareness for LLM Agents](https://arxiv.org/abs/2401.10019) | EMNLP 2024 Findings |
