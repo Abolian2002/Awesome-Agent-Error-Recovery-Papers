@@ -14,7 +14,7 @@ We organize the literature across four core areas:
 ## Overview
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@5596e60/assets/fig01_overview.png" alt="Overview of error recovery in LLM-based agents" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@17b0bf1/assets/fig01_overview.png" alt="Overview of error recovery in LLM-based agents" width="100%">
 </p>
 
 *Overview of error recovery in LLM-based agents: (a) dual-path execution and four-stage recovery loop over the system state, (b) execution worlds and their reversibility boundaries, and (c) distinct evaluation dimensions across fault diagnosis, local repair, and end-to-end task success and safety.*
