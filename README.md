@@ -69,7 +69,6 @@ We organize the literature across four core areas:
 | 2026.06 | [StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems](https://arxiv.org/abs/2606.03467) | KDD 2026 |
 | 2026.05 | [VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems](https://arxiv.org/abs/2605.17467) | NeurIPS 2026 |
 | 2026.04 | [Towards Self-Improving Error Diagnosis in Multi-Agent Systems](https://arxiv.org/abs/2604.17658) | ACL 2026 Findings |
-| 2026.04 | [Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems](https://arxiv.org/abs/2604.22708) | ACL 2026 |
 | 2026.04 | [CodeTracer: Towards Traceable Agent States](https://arxiv.org/abs/2604.11641) | arXiv |
 | 2026.02 | [AgentRx: Diagnosing AI Agent Failures from Execution Trajectories](https://arxiv.org/abs/2602.02475) | EMNLP 2026 Findings |
 | 2026.02 | [AgentFixer: From Failure Detection to Fix Recommendations in LLM Agentic Systems](https://arxiv.org/abs/2603.29848) | AGENT@ICSE 2026 |
@@ -162,7 +161,6 @@ We organize the literature across four core areas:
 
 | Time | Paper Title | Venue |
 | :--- | :--- | :--- |
-| 2026.10 | [Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay](https://arxiv.org/abs/2610.27954) | arXiv |
 | 2026.09 | [Rollback the World, Keep the Reflection: Rollback-Induced Reflection for Long-Horizon LLM Agents](https://arxiv.org/abs/2609.18304) | arXiv |
 | 2026.08 | [AgentRewind: Recoverable Execution for Long-Horizon LLM Agents](https://arxiv.org/abs/2608.14380) | arXiv |
 | 2026.03 | [ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore](https://arxiv.org/abs/2603.20625) | CoDAIM Workshop 2026 |
@@ -197,7 +195,7 @@ We organize the literature across four core areas:
 
 | Time | Paper Title | Venue |
 | :--- | :--- | :--- |
-| 2026.06 | [Self-evolving LLM agents with in-distribution Optimization](https://arxiv.org/abs/2606.07367) | ICML 2026 |
+| 2026.06 | [Self-Evolving LLM Agents with In-Distribution Optimization](https://arxiv.org/abs/2606.07367) | ICML 2026 |
 | 2026.01 | [Robust Tool Use via Fission-GRPO: Learning to Recover from Execution Errors](https://arxiv.org/abs/2601.15625) | ACL 2026 |
 | 2026 | [Reinforcement Learning for Self-Improving Agent with Skill Library](https://aclanthology.org/2026.acl-long.69/) | ACL 2026 |
 | 2025.09 | [Tree Search for LLM Agent Reinforcement Learning](https://openreview.net/forum?id=ZpQwAFhU13) | ICLR 2026 |
@@ -219,6 +217,7 @@ We organize the literature across four core areas:
 | Time | Paper Title | Venue |
 | :--- | :--- | :--- |
 | 2026.08 | [AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling](https://aclanthology.org/2026.emnlp-main.659/) | EMNLP 2026 |
+| 2026.04 | [Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems](https://arxiv.org/abs/2604.22708) | ACL 2026 |
 | 2026.04 | [The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break](https://arxiv.org/abs/2604.11978) | arXiv |
 | 2026.04 | [Aligning Agents via Planning: A Benchmark for Trajectory-Level Reward Modeling](https://arxiv.org/abs/2604.08178) | ACL 2026 |
 | 2026.03 | [AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents](https://arxiv.org/abs/2603.14465) | KDD 2026 |
@@ -233,6 +232,7 @@ We organize the literature across four core areas:
 | Time | Paper Title | Venue |
 | :--- | :--- | :--- |
 | 2026.10 | [ReplayRCA: Measuring Post-hoc Diagnosis and Live Oversight of Agent Failures by Counterfactual Replay](https://arxiv.org/abs/2610.41025) | arXiv |
+| 2026.10 | [Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay](https://arxiv.org/abs/2610.27954) | arXiv |
 | 2026.10 | [CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents](https://arxiv.org/abs/2610.27645) | arXiv |
 | 2026.06 | [To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair](https://arxiv.org/abs/2606.26978) | ISSTA 2026 |
 | 2026 | [ParaRecover: A Process-Level Benchmark for Error Localization and Recovery in Parallel Tool-Use Agents](https://aclanthology.org/2026.emnlp-main.975/) | EMNLP 2026 |
@@ -282,7 +282,7 @@ We organize the literature across four core areas:
 | 2026.06 | [From Question Answering to Task Completion: A Survey on Agent System and Harness Design](https://arxiv.org/abs/2606.20683) | arXiv |
 | 2026 | [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](https://portal.fis.tum.de/en/publications/a-survey-for-llm-agent-trajectory-analysis-from-failure-attributi/) | IEEE TSE 2026 |
 | 2025.08 | [A Survey on the Feedback Mechanism of LLM-based AI Agents](https://www.ijcai.org/proceedings/2025/1175) | IJCAI 2025 |
-| 2025.06 | [A Survey of LLM-based Automated Program Repair: Taxonomies, Design Paradigms, and Applications](https://arxiv.org/abs/2506.23749) | ACM TOSEM 2026 |
+| 2025.06 | [A Survey of LLM-Based Software Repair: Taxonomies, Design Paradigms, and Applications](https://arxiv.org/abs/2506.23749) | ACM TOSEM 2026 |
 | 2025.03 | [A Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) | ACL 2026 Findings |
 | 2024.06 | [When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs](https://arxiv.org/abs/2406.01297) | ACL 2024 |
 
