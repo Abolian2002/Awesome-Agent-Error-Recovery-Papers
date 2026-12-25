@@ -9,7 +9,7 @@ We organize the literature across four core areas:
 * **Failure Detection, Attribution, and Verification**: Runtime monitoring, offline failure attribution, and process supervision.
 * **Error Recovery Mechanisms**: Self-correction and local repair, replanning/search/memory, state rollback and compensation, guardrails and safe fallback, and post-training for error recovery.
 * **Benchmarks and Empirical Studies**: Offline failure traces, interactive environments, fault injection, and safety and reliability evaluation.
-* **Related Surveys**: Neighboring surveys on LLM self-correction, feedback, trajectory analysis, program repair, agent harnesses, evaluation, and safety.
+* **Related Surveys**: Neighboring surveys on agentic AI systems, LLM self-correction, feedback, trajectory analysis, program repair, agent harnesses, evaluation, and safety.
 
 ## Overview
 
@@ -72,6 +72,7 @@ We organize the literature across four core areas:
 | 2026.04 | [CodeTracer: Towards Traceable Agent States](https://arxiv.org/abs/2604.11641) | arXiv |
 | 2026.02 | [AgentRx: Diagnosing AI Agent Failures from Execution Trajectories](https://arxiv.org/abs/2602.02475) | EMNLP 2026 Findings |
 | 2026.02 | [AgentFixer: From Failure Detection to Fix Recommendations in LLM Agentic Systems](https://arxiv.org/abs/2603.29848) | AGENT@ICSE 2026 |
+| 2026.02 | [From Flat Logs to Dependency Graphs: Hierarchical Failure Attribution for LLM Multi-Agent Systems](https://arxiv.org/abs/2602.23701) | IEEE TSE 2026 |
 | 2026.01 | [When Agents Fail: A Comprehensive Study of Bugs in LLM Agents with Automated Labeling](https://arxiv.org/abs/2601.15232) | ISSRE 2026 |
 | 2026.01 | [Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices](https://arxiv.org/abs/2601.02732) | ICSE 2026 |
 | 2025.09 | [Where LLM Agents Fail and How They can Learn From Failures](https://arxiv.org/abs/2509.25370) | arXiv |
@@ -101,19 +102,29 @@ We organize the literature across four core areas:
 
 ## Error Recovery Mechanisms
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@f6dffac/assets/fig03_mechanisms.png" alt="Comparison of error recovery mechanisms across intervention scopes" width="100%">
+</p>
+
+*Comparison of error recovery mechanisms across intervention scopes: around a frozen policy, inference-time interventions progress from (a) local context repair and (b) replanning, search, and memory to (c) state rollback and compensation and (d) pre-execution guardrails and safe fallback, while (e) post-training updates model weights through offline tuning and multi-turn online reinforcement learning.*
+
 ### Self-Correction and Local Repair
 
 | Time | Paper Title | Venue |
 | :--- | :--- | :--- |
+| 2026.12 | [Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models](https://arxiv.org/abs/2612.33133) | Expert Systems with Applications 2026 |
 | 2026.11 | [Same Error, Different Recovery: How Delivery Changes LLM Agent Behavior](https://arxiv.org/abs/2611.11581) | arXiv |
 | 2026.04 | [From Guessing to Seeing: Enhancing LLM-Based Program Repair via Trace-Guided Multi-strategy Debate](https://arxiv.org/abs/2604.02647) | ASE 2026 |
 | 2026.04 | [Empowering Autonomous Debugging Agents with Efficient Dynamic Analysis](https://arxiv.org/abs/2604.24212) | FSE 2026 |
 | 2026.02 | [TraceCoder: A Trace-Driven Multi-Agent Framework for Automated Debugging of LLM-Generated Code](https://doi.org/10.1145/3744916.3773187) | ICSE 2026 |
 | 2026.02 | [ReIn: Conversational Error Recovery with Reasoning Inception](https://arxiv.org/abs/2602.17022) | ICLR 2026 |
+| 2025.09 | [Exploring and Mitigating Fawning Hallucinations in Large Language Models](https://arxiv.org/abs/2509.00869) | Neurocomputing 2026 |
 | 2025.08 | [SHIELDA: Structured Handling of Exceptions in LLM-Driven Agentic Workflows](https://arxiv.org/abs/2508.07935) | arXiv |
+| 2025.07 | [RePaCA: Leveraging Reasoning Large Language Models for Static Automated Patch Correctness Assessment](https://arxiv.org/abs/2507.22580) | Neurocomputing 2026 |
 | 2025.01 | [ProgCo: Program Helps Self-Correction of Large Language Models](https://arxiv.org/abs/2501.01264) | ACL 2025 |
 | 2024.12 | [Understanding the Dark Side of LLMs' Intrinsic Self-Correction](https://arxiv.org/abs/2412.14959) | ACL 2025 |
 | 2024.10 | [AgentOccam: A Simple Yet Strong Baseline for LLM-Based Web Agents](https://arxiv.org/abs/2410.13825) | ICLR 2025 |
+| 2024.08 | [Sycophancy in Vision-Language Models: A Systematic Analysis and an Inference-Time Mitigation Framework](https://arxiv.org/abs/2408.11261) | Neurocomputing 2026 |
 | 2024.08 | [SpecRover: Code Intent Extraction via LLMs](https://arxiv.org/abs/2408.02232) | ICSE 2025 |
 | 2024.07 | [Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489) | FSE 2025 |
 | 2024.05 | [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](https://arxiv.org/abs/2405.15793) | NeurIPS 2024 |
@@ -135,20 +146,25 @@ We organize the literature across four core areas:
 | :--- | :--- | :--- |
 | 2026.10 | [Verify–Backtrack Loop: Structured Precondition Recovery for Long-Horizon Language Agents](https://arxiv.org/abs/2610.41564) | arXiv |
 | 2026.10 | [Sentry: Learning to Recover from LLM Agent Failures at Test Time](https://arxiv.org/abs/2610.02994) | arXiv |
+| 2026.10 | [ASAD: Adaptive Software Agents for Debugging](https://arxiv.org/abs/2610.00629) | IEEE TSE 2026 |
 | 2026.08 | [Diagnosis Before Recovery: Turning Agent Failures into Selective Self-Correction](https://arxiv.org/abs/2608.11772) | arXiv |
 | 2026.08 | [Bench2Robust: Scenario-Controlled Recovery for Tool-Using Agents](https://arxiv.org/abs/2608.11977) | arXiv |
 | 2026.04 | [Complete Cyclic Subtask Graphs for Tool-Using LLM Agents: Flexibility, Cost, and Bottlenecks in Long-Horizon Workflows](https://arxiv.org/abs/2604.22820) | TMLR 2026 |
 | 2026.03 | [ToolTree: Efficient LLM Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning](https://openreview.net/forum?id=Ef5O9gNNLE) | ICLR 2026 |
 | 2026 | [Logic Tree: Topology-Aware Backtracking for DeepResearch Agents](https://aclanthology.org/2026.findings-emnlp.844/) | EMNLP 2026 Findings |
 | 2026 | [CAR: Empowering Agents with Dynamic Tool Synthesis and Global Trajectory Rectification](https://aclanthology.org/2026.findings-acl.869/) | ACL 2026 Findings |
+| 2025.12 | [Embodied Tree of Thoughts: Deliberate Manipulation Planning With Embodied World Model](https://arxiv.org/abs/2512.08188) | IEEE RA-L 2026 |
 | 2025.12 | [DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems](https://arxiv.org/abs/2512.06749) | ICLR 2026 |
 | 2025.07 | [Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling](https://arxiv.org/abs/2507.23370) | arXiv |
+| 2025.04 | [Leveraging Pre-Trained Large Language Models with Refined Prompting for Online Task and Motion Planning](https://arxiv.org/abs/2504.21596) | Neurocomputing 2026 |
 | 2024.11 | [Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks](https://arxiv.org/abs/2411.04468) | arXiv |
 | 2024.11 | [Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents](https://arxiv.org/abs/2411.06559) | TMLR 2025 |
 | 2024.10 | [SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement](https://arxiv.org/abs/2410.20285) | ICLR 2025 |
+| 2024.09 | [SAGE: Self-Evolving Agents with Reflective and Memory-Augmented Abilities](https://arxiv.org/abs/2409.00872) | Neurocomputing 2025 |
 | 2024.08 | [WebPilot: A Versatile and Autonomous Multi-Agent System for Web Task Execution with Strategic Exploration](https://arxiv.org/abs/2408.15978) | AAAI 2025 |
 | 2024.07 | [Tree Search for Language Model Agents](https://arxiv.org/abs/2407.01476) | TMLR 2025 |
 | 2024.06 | [Trace is the Next AutoDiff: Generative Optimization with Rich Feedback, Execution Traces, and LLMs](https://arxiv.org/abs/2406.16218) | NeurIPS 2024 |
+| 2024.02 | [TDAG: A Multi-Agent Framework Based on Dynamic Task Decomposition and Agent Generation](https://arxiv.org/abs/2402.10178) | Neural Networks 2025 |
 | 2023.10 | [Thought Propagation: An Analogical Approach to Complex Reasoning with Large Language Models](https://arxiv.org/abs/2310.03965) | ICLR 2024 |
 | 2023.10 | [Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models](https://arxiv.org/abs/2310.04406) | ICML 2024 |
 | 2023.08 | [ExpeL: LLM Agents Are Experiential Learners](https://arxiv.org/abs/2308.10144) | AAAI 2024 |
@@ -201,6 +217,7 @@ We organize the literature across four core areas:
 | 2025.09 | [Tree Search for LLM Agent Reinforcement Learning](https://openreview.net/forum?id=ZpQwAFhU13) | ICLR 2026 |
 | 2025.09 | [PALADIN: Self-Correcting Language Model Agents to Cure Tool-Failure Cases](https://arxiv.org/abs/2509.25238) | ICLR 2026 |
 | 2025.09 | [Failure Makes the Agent Stronger: Enhancing Accuracy through Structured Reflection for Reliable Tool Interactions](https://arxiv.org/abs/2509.18847) | ACL 2026 Findings |
+| 2025.05 | [Self-Bootstrapping Automated Program Repair: Using LLMs to Generate and Evaluate Synthetic Training Data for Bug Repair](https://arxiv.org/abs/2505.07372) | Expert Systems with Applications 2026 |
 | 2025.03 | [SEAlign: Alignment Training for Software Engineering Agent](https://doi.org/10.1145/3744916.3764563) | ICSE 2026 |
 | 2024.12 | [Training Software Engineering Agents and Verifiers with SWE-Gym](https://arxiv.org/abs/2412.21139) | ICML 2025 |
 | 2024.10 | [SuperCorrect: Advancing Small LLM Reasoning with Thought Template Distillation and Self-Correction](https://arxiv.org/abs/2410.09008) | ICLR 2025 |
@@ -234,6 +251,7 @@ We organize the literature across four core areas:
 | 2026.10 | [ReplayRCA: Measuring Post-hoc Diagnosis and Live Oversight of Agent Failures by Counterfactual Replay](https://arxiv.org/abs/2610.41025) | arXiv |
 | 2026.10 | [Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay](https://arxiv.org/abs/2610.27954) | arXiv |
 | 2026.10 | [CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents](https://arxiv.org/abs/2610.27645) | arXiv |
+| 2026.09 | [Learning How Much to Collaborate: Difficulty-Aware Topology Selection for Multi-Agent Code Generation](https://arxiv.org/abs/2609.13890) | Neurocomputing 2026 |
 | 2026.06 | [To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair](https://arxiv.org/abs/2606.26978) | ISSTA 2026 |
 | 2026 | [ParaRecover: A Process-Level Benchmark for Error Localization and Recovery in Parallel Tool-Use Agents](https://aclanthology.org/2026.emnlp-main.975/) | EMNLP 2026 |
 | 2025.11 | [LoCoBench-Agent: An Interactive Benchmark for LLM Agents in Long-Context Software Engineering](https://arxiv.org/abs/2511.13998) | arXiv |
@@ -256,6 +274,7 @@ We organize the literature across four core areas:
 | 2026.07 | [ToolFailBench: Diagnosing Tool-Use Failures in LLM Agents](https://arxiv.org/abs/2607.04686) | ICML 2026 Workshop |
 | 2026.06 | [When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents](https://arxiv.org/abs/2606.05806) | arXiv |
 | 2026.05 | [SREGym: A Live Benchmark for AI SRE Agents with High-Fidelity Failure Scenarios](https://openreview.net/forum?id=A5bNdaH8CI) | NeurIPS 2026 |
+| 2026.04 | [Tool Retrieval Bridge: Aligning Vague Instructions with Retriever Preferences via Bridge Model](https://arxiv.org/abs/2604.07816) | Neural Networks 2026 |
 | 2026.02 | [AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition](https://proceedings.mlr.press/v306/wang26ab.html) | ICML 2026 |
 
 ### Safety and Reliability
@@ -278,6 +297,7 @@ We organize the literature across four core areas:
 
 | Time | Paper Title | Venue |
 | :--- | :--- | :--- |
+| 2026.10 | [Agentic AI Systems: A Systematic Survey of Multi-Agent Architectures, Cognitive Foundations, Interaction, Explainability, Security, and Performance Evaluation](https://doi.org/10.1016/j.neucom.2026.134049) | Neurocomputing 2026 |
 | 2026.06 | [Toward Safe LLM Agents: A Survey of Specification, Verification, and Enforcement](https://arxiv.org/abs/2608.14590) | arXiv |
 | 2026.06 | [From Question Answering to Task Completion: A Survey on Agent System and Harness Design](https://arxiv.org/abs/2606.20683) | arXiv |
 | 2026 | [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](https://portal.fis.tum.de/en/publications/a-survey-for-llm-agent-trajectory-analysis-from-failure-attributi/) | IEEE TSE 2026 |
