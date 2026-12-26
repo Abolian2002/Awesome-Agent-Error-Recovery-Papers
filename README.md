@@ -14,7 +14,7 @@ We organize the literature across four core areas:
 ## Overview
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@f8e7f9f/assets/fig01_overview.png" alt="Overview of error recovery in LLM-based agents" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@47d109a/assets/fig01_overview.png" alt="Overview of error recovery in LLM-based agents" width="100%">
 </p>
 
 *Overview of error recovery in LLM-based agents: (a) dual-path execution and four-stage recovery loop over the system state, (b) execution worlds and their reversibility boundaries, and (c) distinct evaluation dimensions across fault diagnosis, local repair, and end-to-end task success and safety.*
@@ -103,7 +103,7 @@ We organize the literature across four core areas:
 ## Error Recovery Mechanisms
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@6b524de/assets/fig03_mechanisms.png" alt="Comparison of error recovery mechanisms across intervention scopes" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@47d109a/assets/fig03_mechanisms.png" alt="Comparison of error recovery mechanisms across intervention scopes" width="100%">
 </p>
 
 *Comparison of error recovery mechanisms across intervention scopes: around a frozen policy, inference-time interventions progress from (a) local context repair and (b) replanning, search, and memory to (c) state rollback and compensation and (d) pre-execution guardrails and safe fallback, while (e) post-training updates model weights through offline tuning and multi-turn online reinforcement learning.*
