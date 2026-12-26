@@ -103,7 +103,7 @@ We organize the literature across four core areas:
 ## Error Recovery Mechanisms
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@f6dffac/assets/fig03_mechanisms.png" alt="Comparison of error recovery mechanisms across intervention scopes" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Abolian2002/Awesome-Agent-Error-Recovery-Papers@6b524de/assets/fig03_mechanisms.png" alt="Comparison of error recovery mechanisms across intervention scopes" width="100%">
 </p>
 
 *Comparison of error recovery mechanisms across intervention scopes: around a frozen policy, inference-time interventions progress from (a) local context repair and (b) replanning, search, and memory to (c) state rollback and compensation and (d) pre-execution guardrails and safe fallback, while (e) post-training updates model weights through offline tuning and multi-turn online reinforcement learning.*
@@ -251,7 +251,7 @@ We organize the literature across four core areas:
 | 2026.10 | [ReplayRCA: Measuring Post-hoc Diagnosis and Live Oversight of Agent Failures by Counterfactual Replay](https://arxiv.org/abs/2610.41025) | arXiv |
 | 2026.10 | [Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay](https://arxiv.org/abs/2610.27954) | arXiv |
 | 2026.10 | [CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents](https://arxiv.org/abs/2610.27645) | arXiv |
-| 2026.09 | [Learning How Much to Collaborate: Difficulty-Aware Topology Selection for Multi-Agent Code Generation](https://arxiv.org/abs/2609.13890) | Neurocomputing 2026 |
+| 2026.09 | [Learning How Much to Collaborate: Difficulty-Aware Topology Selection for Multi-Agent Code Generation](https://arxiv.org/abs/2609.13890) | Neurocomputing 2027 |
 | 2026.06 | [To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair](https://arxiv.org/abs/2606.26978) | ISSTA 2026 |
 | 2026 | [ParaRecover: A Process-Level Benchmark for Error Localization and Recovery in Parallel Tool-Use Agents](https://aclanthology.org/2026.emnlp-main.975/) | EMNLP 2026 |
 | 2025.11 | [LoCoBench-Agent: An Interactive Benchmark for LLM Agents in Long-Context Software Engineering](https://arxiv.org/abs/2511.13998) | arXiv |
